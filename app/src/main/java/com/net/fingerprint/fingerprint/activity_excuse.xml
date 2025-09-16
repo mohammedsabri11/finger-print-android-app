@@ -1,0 +1,152 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="3dp"
+android:background="@color/colorwhite"
+
+    android:layoutDirection="rtl"
+    android:textDirection="rtl"
+    tools:context=".ExcuseActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:id="@+id/ac_title"
+        android:weightSum="2"
+
+        android:layout_margin="6dp"
+        android:background="@drawable/backwithborder"
+        android:padding="4dp"
+        >
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:gravity="center"
+
+            android:text="قم برفع ملف عذرك"
+
+            android:textSize="@dimen/headerTextSize"
+         android:layout_marginTop="3dp"
+            android:textColor="@android:color/black"
+            android:layout_marginLeft="@dimen/marginlr"
+            android:layout_marginRight="@dimen/marginlr"
+            />
+        <ImageView
+            android:layout_width="66dp"
+            android:layout_height="66dp"
+            android:layout_marginTop="4dp"
+            android:layout_gravity="center_horizontal"
+
+
+            android:background="@mipmap/upload"
+            android:layout_marginBottom="4dp"
+            />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="22dp"
+        android:layout_below="@id/ac_title"
+        android:id="@+id/ac_form1"
+        android:weightSum="3"
+android:layout_marginBottom="3dp"
+        android:gravity="center_horizontal"
+
+        android:padding="2dp"
+        >
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/textb_h"
+            android:layout_weight="2"
+            android:background="@drawable/backwithborder"
+android:textDirection="ltr"
+            android:textSize="@dimen/text_TextSize"
+            android:id="@+id/path1"
+            android:padding="2dp"
+            android:textStyle="bold"
+            android:layout_marginTop="@dimen/marginexcusetop"
+            android:layout_marginBottom="@dimen/marginexcusetop"
+            android:layout_marginLeft="@dimen/marginexcusele"
+            android:layout_marginRight="3dp"
+            />
+        <Button
+
+            android:text="رفع ملف"
+            android:layout_weight="1"
+            style="@style/buttonstyleexcusse"
+            android:layout_gravity="center"
+
+
+            android:id="@+id/open_gallary"
+           />
+
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@id/ac_form1"
+
+        android:weightSum="3"
+android:layout_marginTop="6dp"
+        android:id="@+id/form2"
+        android:padding="3dp"
+        android:gravity="center_horizontal"
+
+        >
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/textb_h"
+          android:layout_weight="2"
+            android:textDirection="ltr"
+            android:background="@drawable/backwithborder"
+            android:layout_gravity="center"
+            android:textSize="@dimen/text_TextSize"
+android:padding="2dp"
+android:id="@+id/path2"
+            android:textStyle="bold"
+            android:layout_marginTop="@dimen/marginexcusetop"
+            android:layout_marginBottom="@dimen/marginexcusetop"
+            android:layout_marginLeft="@dimen/marginexcusele"
+            android:layout_marginRight="3dp"
+            />
+        <Button
+
+            android:text="التقاط صورة"
+        android:layout_weight="1"
+          style="@style/buttonstyleexcusse"
+            android:layout_gravity="center"
+
+
+
+            android:id="@+id/open_camara"
+            />
+
+    </LinearLayout>
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="133dp"
+        android:layout_below="@id/form2"
+        android:id="@+id/viimage"
+        android:layout_marginTop="4dp"
+
+        />
+    <Button
+
+
+        android:text="ارسال"
+
+        android:layout_marginTop="5dp"
+        android:layout_below="@id/viimage"
+        android:id="@+id/ex__send"
+     android:paddingRight="44dp"
+        android:paddingLeft="44dp"
+style="@style/buttonstyle"
+
+android:layout_marginHorizontal="211dp"
+
+        />
+</RelativeLayout>

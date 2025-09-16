@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="net.hr.hr">
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-feature android:name="android.hardware.camera"
+        android:required="true" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity
+            android:name=".Home"
+            android:label="@string/app_name"
+            android:theme="@style/AppTheme.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".LoginActivity" android:label="@string/loginlabel">
+
+
+
+
+        </activity>
+
+        <activity android:name=".Profile2Activity" />
+
+        <activity android:name=".SetNewPassword" />
+
+        <activity android:name=".Setting2Activity"  android:label="@string/item_1" />
+
+        <activity android:name=".StartActivity" />
+
+        <activity android:name=".FingerprintActivity" />
+        <activity android:name=".CheckInActivity"
+            android:parentActivityName=".Home"/>
+        <activity android:name=".ObjectionActivity"  android:label="@string/item_5"
+            android:parentActivityName=".Home"/>
+
+        <activity android:name=".ExcuseActivity" android:label="@string/item_6"
+            android:parentActivityName=".Home"/>
+
+        <activity android:name=".SplashActivity">
+
+        </activity>
+
+        <activity android:name=".PayrollnActivity"  android:label="@string/item_3"
+            android:parentActivityName=".Home"/>
+
+        <activity android:name=".PerformanceActivity"  android:label="@string/item_4"
+            android:parentActivityName=".Home"/>
+
+
+    </application>
+
+</manifest>
